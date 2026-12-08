@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4734](https://img.shields.io/badge/unsolved--science-PR%20%234734-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4734)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) affirmative resolution of **Problem 5.9 (Dilworth–Girardi, 2001)** in J. Rodríguez, *Open problems in Banach spaces and measure theory* (`arXiv:1607.07787`, `ARXM-30107`).
 
