@@ -1,0 +1,23 @@
+{
+  "title": "Affirmative Resolution of Dilworth–Girardi Problem 5.9: Original Tsirelson Space Has Property $(D_1)$ (arXiv:1607.07787)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) affirmative resolution of Problem 5.9 (Dilworth–Girardi, 2001) in J. Rodríguez, Open problems in Banach spaces and measure theory (arXiv:1607.07787, ARXM-30107).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1607.07787",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
